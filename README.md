@@ -1,4 +1,4 @@
-# Pineapple Solar Controller
+#Solar Controller
 
 **Repository:** Solar-controller  
 **Project name / code name:** Pineapple Solar Controller  
