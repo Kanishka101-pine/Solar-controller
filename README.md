@@ -12,16 +12,15 @@ The current hardware design uses a buck-converter power stage and an ESP32-WROOM
 
 ## Current development status
 
-**This project is currently under development.** The schematic diagram and PCB design have been completed and their design exports are included here. This does not imply that the assembled hardware, firmware, charging algorithms, thermal behavior, or protection functions have been fully tested or validated. Design details may change as development continues.
+**This project is currently under development.** The schematic diagram and PCB design have been completed and their editable EasyEDA JSON exports are included here. This does not imply that the assembled hardware, firmware, charging algorithms, thermal behavior, or protection functions have been fully tested or validated. Design details may change as development continues.
 
 Do not treat this revision as a production-ready battery charger. Electrical ratings, component suitability, PCB clearances, thermal performance, and protection behavior require appropriate engineering review and validation before hardware operation.
 
 ## Repository contents
 
-- `Hardware/Schematic/` — EasyEDA schematic source.
-- `Hardware/PCB/` — EasyEDA PCB source.
-- `Manufacturing/Gerbers/` — Gerber manufacturing export.
-- `Documentation/` — schematic preview.
+- `Hardware/Schematic/Pineapple-Solar-Controller.json` — editable EasyEDA schematic source.
+- `Hardware/PCB/Pineapple-Solar-Controller-PCB.json` — editable EasyEDA PCB source.
+- Gerber manufacturing ZIP and schematic preview image were supplied with the project but are not yet included in this repository upload.
 
 ## Current design targets
 
